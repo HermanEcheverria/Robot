@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/andre/AppData/Roaming/Claude/local-agent-mode-sessions/skills-plugin/6d612061-cbc9-4e98-9d10-115749a7da45/cd4d096a-f267-4fe9-986d-2151df8390c1/skills/docx/**)",
+      "Bash(pandoc \"C:\\\\Users\\\\andre\\\\Downloads\\\\Guia_Proyecto_1_YOLO_SCARA_NXT_9797 \\(1\\).docx\" -o output.md)",
+      "Bash(python \"C:\\\\Users\\\\andre\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\6d612061-cbc9-4e98-9d10-115749a7da45\\\\cd4d096a-f267-4fe9-986d-2151df8390c1\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\andre\\\\Downloads\\\\Guia_Proyecto_1_YOLO_SCARA_NXT_9797 \\(1\\).docx\" \"C:\\\\Users\\\\andre\\\\Downloads\\\\guia_unpacked\")",
+      "Bash(python3 \"C:\\\\Users\\\\andre\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\6d612061-cbc9-4e98-9d10-115749a7da45\\\\cd4d096a-f267-4fe9-986d-2151df8390c1\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\andre\\\\Downloads\\\\Guia_Proyecto_1_YOLO_SCARA_NXT_9797 \\(1\\).docx\" \"C:\\\\Users\\\\andre\\\\Downloads\\\\guia_unpacked\")",
+      "Read(//c/Windows/**)",
+      "Bash(ls /c/Python*/python.exe)",
+      "Bash(py \"C:\\\\Users\\\\andre\\\\AppData\\\\Roaming\\\\Claude\\\\local-agent-mode-sessions\\\\skills-plugin\\\\6d612061-cbc9-4e98-9d10-115749a7da45\\\\cd4d096a-f267-4fe9-986d-2151df8390c1\\\\skills\\\\docx\\\\scripts\\\\office\\\\unpack.py\" \"C:\\\\Users\\\\andre\\\\Downloads\\\\Guia_Proyecto_1_YOLO_SCARA_NXT_9797 \\(1\\).docx\" \"C:\\\\Users\\\\andre\\\\Downloads\\\\guia_unpacked\")",
+      "Read(//c/Users/andre/Downloads/**)",
+      "Bash(py -c \":*)",
+      "WebSearch",
+      "WebFetch(domain:universe.roboflow.com)"
+    ]
+  }
+}
